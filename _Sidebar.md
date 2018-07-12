@@ -6,5 +6,5 @@ pinpoint
 ---
 
 External projects 
-* [[ Jamf ]]
+* [[ Jamf - extension attribute ]]
 * [[ MunkiReport Setup ]]
