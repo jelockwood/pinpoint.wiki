@@ -5,7 +5,7 @@ pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferen
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
-| USE_ALTITUDE | boolean | False | If set to true then pinpoint will also use the Google Elevation API to determine the altitude, if set to false it skips this and records the altitude as zero but saves on an additional API call thereby either preventing you exceeding your quota or reducing the cost. | 
+| USE_ALTITUDE | boolean | FALSE | If set to true then pinpoint will also use the Google Elevation API to determine the altitude, if set to false it skips this and records the altitude as zero but saves on an additional API call thereby either preventing you exceeding your quota or reducing the cost. | 
 | YOUR_API_KEY | string |  | API key for using the Google location service api. [Get your key here]. |
 
 ## Sample
