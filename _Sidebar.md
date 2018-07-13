@@ -1,6 +1,7 @@
 pinpoint
 * [[ Home ]]
 * [[ Troubleshooting ]]
+* [[ Preferences ]]
 * [[ FAQ ]]
 
 ---
