@@ -35,6 +35,8 @@ Here's a sample of `/Library/Preferences/com.jelockwood.pinpoint.plist`:
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>USE_GEOCODE</key>
+	<true/>
 	<key>USE_ALTITUDE</key>
 	<false/>
 	<key>YOUR_API_KEY</key>
