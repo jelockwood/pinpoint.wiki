@@ -11,3 +11,7 @@ Due to the way extension attributes work in JSS it will be updated at the interv
 Note: Scripts for extension attributes in JSS cannot be passed command line parameters, you will therefore either need to hard code in to the script itself the Google API key and other parameters, or you will need to make sure these parameters have been created on each client Mac either in a local preference file or by using JAMF JSS to push these preferences as Configuration Profile of type Custom Setting. Here is what an example Custom Setting would look like in JSS.
 
 ![](https://github.com/jelockwood/pinpoint/blob/master/support_files/configuration-profile-custom.png)
+
+As a reminder, JSS requires you to upload the Custom Settings as an XML plist file. If the plist file is in binary format you must first convert it to XML format using the following command.
+
+`plutil -convert xml1 ExampleBinary.plist`
