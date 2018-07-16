@@ -4,7 +4,7 @@ pinpoint is a script that is able to find the location of your Mac using Google'
 
 * Continuously checks for location updates in the background
 * Stores location locally on disk in a plist for easy parsing
-* Has no server backend
+* Has no server backend (unless you count the Google APIs)
 * Does not use or require Apple's Location Services API
 * Free
 
