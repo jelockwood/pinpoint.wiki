@@ -43,6 +43,6 @@ Sadly as of July 18th 2018 it now requires you to enable billing on your API acc
 
 It is your responsibility to set your API account up appropriately and to be aware of the potential cost consequences.
 
-To use the service you will need an API key. Please refer to the [GoogleAPIs](https://github.com/jelockwood/pinpoint/wiki/GoogleAPIs) for using the Google location service api. [Get your key here](https://developers.google.com/maps/documentation/geolocation/get-api-key).
+To use the service you will need an API key. Please refer to the [Google-APIs](https://github.com/jelockwood/pinpoint/wiki/Google-APIs) for using the Google location service api. [Get your key here](https://developers.google.com/maps/documentation/geolocation/get-api-key).
 
 Additional information can be found: https://developers.google.com/maps/documentation/geocoding/usage-limits
