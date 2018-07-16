@@ -1,7 +1,7 @@
 pinpoint uses at least one and optionally up to three Google APIs, these are as follows -
 
 1. Google Geolocation API - compulsory, this uses a list of WiFi BSSIDs to find your latitude and longitude
-2. Google Geocode API - optional, this uses the latitude and longitude and lookups the matching street address, this is referred to as a 'reverse' Geocode lookup
+2. Google Geocode API - optional, this uses the latitude and longitude and looks up the matching street address, this is referred to as a 'reverse' Geocode lookup
 3. Google Elevation API - optional, this uses the latitude and longitude and lookups the matching elevation aka altitude of your location
 
 pinpoint defaults to using both the compulsory Geolocation API and the optional Geocode API. As standard pinpoint does not use the Elevation API and hence will default to returning an altitude of zero metres.
