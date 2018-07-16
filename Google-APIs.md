@@ -14,6 +14,6 @@ All three APIs are in the Maps category and the Places sub-category. You will ne
 
 Warning! Use of these APIs used to be possible free of charge, it is now as of July 16th 2018 a billable service, however as far as I can see you do get a free $200 credit per month. Therefore as long as your usage is low enough you should not incur any costs. You should also be able to set a usage cap on your project to prevent exceeding this free credit level.
 
-[Geolocation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geolocation)
-[Geocoding API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geocoding)
-[Elevation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#elevation)
+* [Geolocation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geolocation)
+* [Geocoding API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geocoding)
+* [Elevation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#elevation)
