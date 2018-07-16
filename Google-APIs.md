@@ -8,7 +8,7 @@ pinpoint defaults to using both the compulsory Geolocation API and the optional 
 
 You need to have a Google account and via this account enable the above APIs. The first link will let you search for and enable the above APIs
 
-https://console.developers.google.com/apis/library
+[Google APIs library](https://console.developers.google.com/apis/library)
 
 All three APIs are in the Maps category and the Places sub-category. You will need to create a 'project' to which your activated APIs and API keys are linked.
 
@@ -17,3 +17,9 @@ Warning! Use of these APIs used to be possible free of charge, it is now as of J
 * [Geolocation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geolocation)
 * [Geocoding API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geocoding)
 * [Elevation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#elevation)
+
+The pinpoint launchdaemon is set to run a query very hour, if you only used the compulsory Geolocation API then this would be a potential 24 API calls per device per day. In reality an averagely used computer would not be turned on all day long so you could potentially expect an average use of 12 cycles. If you used all three APIs this would amount to 36 API calls per device per day. Again you may or may not expect usage on weekends or holidays.
+
+1. [Getting a Geolocation API key](https://developers.google.com/maps/documentation/geolocation/get-api-key)
+2. [Getting a Geocoding API key](https://developers.google.com/maps/documentation/geocoding/get-api-key)
+3. [Getting an Elevation API key](https://developers.google.com/maps/documentation/elevation/get-api-key)
