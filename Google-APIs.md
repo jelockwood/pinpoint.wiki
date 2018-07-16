@@ -23,3 +23,5 @@ The pinpoint launchdaemon is set to run a query very hour, if you only used the 
 1. [Getting a Geolocation API key](https://developers.google.com/maps/documentation/geolocation/get-api-key)
 2. [Getting a Geocoding API key](https://developers.google.com/maps/documentation/geocoding/get-api-key)
 3. [Getting an Elevation API key](https://developers.google.com/maps/documentation/elevation/get-api-key)
+
+Note: You can and indeed I strongly recommend you do use the same API key for all three APIs. My pinpoint is only designed to use a single API key.
