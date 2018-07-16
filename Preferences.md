@@ -13,7 +13,7 @@ The order pinpoint looks for preferences is -
 
 1. Command line options
 2. Managed Preferences - as pushed by an MDM system
-3. Local Preferences - /Library/Preferences/com.jelockwood.pinpoint.plist
+3. Local Preferences - `/Library/Preferences/com.jelockwood.pinpoint.plist`
 4. Hard coded in to the script itself
 
 If the Google API key is found using say option 1 above then the remaining options are skipped.
