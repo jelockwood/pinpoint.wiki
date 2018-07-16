@@ -10,7 +10,11 @@ You need to have a Google account and via this account enable the above APIs. Th
 
 [Google APIs library](https://console.developers.google.com/apis/library)
 
-All three APIs are in the Maps category and the Places sub-category. You will need to create a 'project' to which your activated APIs and API keys are linked.
+All three APIs are in the Maps category and the Places sub-category. You will need to create a 'project' to which your activated APIs and API keys are linked. Once you have created a project select it as per Image1 below and then add the API as per Image1 and Image2.
+
+![Image1](https://github.com/jelockwood/pinpoint/blob/master/support_files/google-api1.png)
+
+![Image2](https://github.com/jelockwood/pinpoint/blob/master/support_files/google-api2.png)
 
 Warning! Use of these APIs used to be possible free of charge, it is now as of July 16th 2018 a billable service, however as far as I can see you do get a free $200 credit per month as described [here](https://cloud.google.com/maps-platform/pricing/). Therefore as long as your usage is low enough you should not incur any costs. You should also be able to set a usage cap on your project to prevent exceeding this free credit level. Unfortunately you cannot set a usage cap at a monthly level to match the $200 credit, you instead have to set a daily usage limit, this will depend on how many APIs you chose to use, how many devices you have and how many hours per day they operate, however the total number of API calls per month that would equate to the free credit of $200 is 40,000. Non profit organisations may be able to enrol as not for profit and get free credits to use these Maps APIs. See - https://support.google.com/nonprofits/answer/3367237?hl=en-GB
 
