@@ -23,8 +23,8 @@ For pinpoint we are sending information on wireless networks; MAC addresses, sig
 
 ## Technologies Used
 
-### Google's Geocoding API
-This script only has the option of using Google's Geocoding API for lookup and address (reverse) lookup requests. It also uses Google's Elevation API to find your altitude.
+### Google's Geolocation and Geocoding APIs
+This script only has the option of using Google's Geolocation API to find your location and Geocoding API for address (reverse) lookup requests. It also optionally uses Google's Elevation API to find your altitude.
 
 This works by scanning for wireless networks using Apple's `airport` command located:
 
