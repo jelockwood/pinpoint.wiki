@@ -1,5 +1,5 @@
 ## Introduction
-pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferences domain,  `/Library/Preferences/com.jelockwood.pinpoint.plist`, however configuration profiles pushed via your Mobile Device Management (MDM) solution are also supported.
+pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferences domain,  `/Library/Preferences/com.jelockwood.pinpoint.plist`, however configuration profiles pushed via your Mobile Device Management (MDM) solution are also supported as is specifying them as command line parameters.
 
 You would set the values using the standard defaults command as follows.
 
@@ -8,6 +8,13 @@ You would set the values using the standard defaults command as follows.
 `sudo defaults write /Library/Preferences/com.jelockwood.pinpoint USE_ALTITUDE -bool FALSE`
 
 `sudo defaults write /Library/Preferences/com.jelockwood.pinpoint YOUR_API_KEY -string "yourkeygoeshere"`
+
+The order pinpoint looks for preferences is -
+
+1. Command line options
+2. Managed Preferences - as pushed by an MDM system
+3. Local Preferences - /Library/Preferences/com.jelockwood.pinpoint.plist
+4. Hard coded in to the script itself
 
 ### Supported Keys
 
