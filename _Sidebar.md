@@ -1,5 +1,6 @@
 pinpoint
 * [[ Home ]]
+* [[ Google APIs ]]
 * [[ Troubleshooting ]]
 * [[ Preferences ]]
 * [[ FAQ ]]
