@@ -4,7 +4,7 @@ In order to use pintpoint to populate an extension attribute you need to create 
 
 ![](https://github.com/jelockwood/pinpoint/blob/master/support_files/extension_attribute.png)
 
-You then need to paste in the pinpoint.sh script in to the script box.
+You then need to paste in to the script box the pinpoint.sh script.
 
 Due to the way extension attributes work in JSS it will be updated at the interval you have defined the JSS recon process to run, this is typically weekly or daily. If this is the only use you make of pinpoint you do not need to directly install pinpoint on the client Macs at all as it will only be run via JSS.
 
