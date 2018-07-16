@@ -24,7 +24,7 @@ For pinpoint we are sending information on wireless networks; MAC addresses, sig
 ## Technologies Used
 
 ### Google's Geocoding API
-This script only has the option of using Google's Geocoding API for lookup and address (reverse) lookup requests. It also uses Google's Elevation API to find your altitid
+This script only has the option of using Google's Geocoding API for lookup and address (reverse) lookup requests. It also uses Google's Elevation API to find your altitude.
 
 This works by scanning for wireless networks using Apple's `airport` command located:
 
@@ -43,6 +43,6 @@ Sadly as of July 18th 2018 it now requires you to enable billing on your API acc
 
 It is your responsibility to set your API account up appropriately and to be aware of the potential cost consequences.
 
-To use the service you will need an API key. Please refer to the [preferences](https://github.com/clburlison/pinpoint/wiki/Preferences) for using the Google location service api. [Get your key here](https://developers.google.com/maps/documentation/geolocation/get-api-key).
+To use the service you will need an API key. Please refer to the [GoogleAPIs](https://github.com/jelockwood/pinpoint/wiki/GoogleAPIs) for using the Google location service api. [Get your key here](https://developers.google.com/maps/documentation/geolocation/get-api-key).
 
 Additional information can be found: https://developers.google.com/maps/documentation/geocoding/usage-limits
