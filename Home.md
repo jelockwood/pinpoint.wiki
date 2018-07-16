@@ -33,7 +33,7 @@ This works by scanning for wireless networks using Apple's `airport` command loc
 /System/Library/PrivateFrameworks/Apple80211.framework/Versions/A/Resources/airport
 ```
 
-After a XML list of near wireless networks is returned we process that data to find the 5 wireless access point's (WAP) that are closest to your Mac. We do this by sorting based on the wireless signal strength. Then we send those networks to Google's [Geocoding API](https://developers.google.com/maps/documentation/geocoding/) in a http GET request in order to find our Latitude and Longitude. Followed by a secondary API call to do the address lookup.
+After a XML list of near wireless networks is returned we process that data to find the up to 12 wireless access point's (WAP) that are closest to your Mac. We do this by sorting based on the wireless signal strength. Then we send those networks to Google's [Geocoding API](https://developers.google.com/maps/documentation/geocoding/) in a http GET request in order to find our Latitude and Longitude. Followed by a secondary API call to do the address lookup.
 
 This API used to have the following limits: 
 
