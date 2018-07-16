@@ -14,9 +14,9 @@ All three APIs are in the Maps category and the Places sub-category. You will ne
 
 Warning! Use of these APIs used to be possible free of charge, it is now as of July 16th 2018 a billable service, however as far as I can see you do get a free $200 credit per month as described [here](https://cloud.google.com/maps-platform/pricing/). Therefore as long as your usage is low enough you should not incur any costs. You should also be able to set a usage cap on your project to prevent exceeding this free credit level.
 
-* [Geolocation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geolocation)
-* [Geocoding API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geocoding)
-* [Elevation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#elevation)
+1. [Geolocation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geolocation)
+2. [Geocoding API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#geocoding)
+3. [Elevation API billing information](https://developers.google.com/maps/billing/understanding-cost-of-use?hl=en_GB#elevation)
 
 The pinpoint launchdaemon is set to run a query very hour, if you only used the compulsory Geolocation API then this would be a potential 24 API calls per device per day. In reality an averagely used computer would not be turned on all day long so you could potentially expect an average use of 12 cycles. If you used all three APIs this would amount to 36 API calls per device per day. Again you may or may not expect usage on weekends or holidays.
 
