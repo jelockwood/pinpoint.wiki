@@ -6,7 +6,7 @@ pinpoint is a script that is able to find the location of your Mac using Google'
 * Stores location locally on disk in a plist for easy parsing
 * Has no server backend (unless you count the Google APIs)
 * Does not use or require Apple's Location Services API
-* Free
+* Free (as long as you stay with in the monthly $200 free credit limit)
 
 
 pinpoint requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit. Your Mac does _not_ need to be connected to an active SSID for location data to be found, just enabled. If you normally keep your wireless adapter disabled pinpoint can enable it for the run and disable it post run.
