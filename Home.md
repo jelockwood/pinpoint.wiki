@@ -46,4 +46,4 @@ It is your responsibility to set your API account up appropriately and to be awa
 
 To use the service you will need an API key. Please refer to the [Google APIs](https://github.com/jelockwood/pinpoint/wiki/Google-APIs) for using the Google location service api. [Get your key here](https://developers.google.com/maps/documentation/geolocation/get-api-key).
 
-Additional information can be found: https://developers.google.com/maps/documentation/geocoding/usage-limits
+Additional information can be found: https://developers.google.com/maps/documentation/geolocation/usage-limits
