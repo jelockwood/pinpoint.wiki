@@ -1,10 +1,17 @@
 ## Introduction
-pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferences domain,  `/Library/Preferences/com.jelockwood.pinpoint.plist`, however configuration profiles are also supported.
+pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferences domain,  `/Library/Preferences/com.jelockwood.pinpoint.plist`, however configuration profiles pushed via your Mobile Device Management (MDM) solution are also supported.
+
+You would set the values using the standard defaults command as follows.
+
+sudo defaults write /Library/Preferences/com.jelockwood.pinpoint USE_GEOCODE -bool TRUE
+sudo defaults write /Library/Preferences/com.jelockwood.pinpoint USE_ALTITUDE -bool FALSE
+sudo defaults write /Library/Preferences/com.jelockwood.pinpoint YOUR_API_KEY -string "yourkeygoeshere"
 
 ### Supported Keys
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
+| USE_GEOCODE | boolean | TRUE | If set to true then pinpoint will also use the Google Geocode API to look up the street address for the location, if set to false it skips this and records the location as an empty string but saves on an additional API call thereby either preventing you exceeding your quota or reducing the cost. | 
 | USE_ALTITUDE | boolean | FALSE | If set to true then pinpoint will also use the Google Elevation API to determine the altitude, if set to false it skips this and records the altitude as zero but saves on an additional API call thereby either preventing you exceeding your quota or reducing the cost. | 
 | YOUR_API_KEY | string |  | API key for using the Google location service api. [Get your key here]. |
 
