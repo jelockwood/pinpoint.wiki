@@ -18,6 +18,10 @@ The order pinpoint looks for preferences is -
 
 If the Google API key is found using say option 1 above then the remaining options are skipped.
 
+If your using command line options you can get help by specifying pinpoint.sh -h however as a quick summary if you include the options for either altitude or geocode this means those settings are true and if you do not include those options they are considered to be as hardcoded into the script. Here is an example execution of pinpoint with options:
+
+`pinpoint --altitude --geocode --key yourapikeygoeshere`
+
 ### Supported Keys
 
 | Key | Type | Default | Description |
