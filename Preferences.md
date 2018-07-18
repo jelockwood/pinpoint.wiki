@@ -1,5 +1,5 @@
 ## Introduction
-pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferences domain,  `/Library/Preferences/com.jelockwood.pinpoint.plist`, however configuration profiles pushed via your Mobile Device Management (MDM) solution are also supported as is specifying them as command line parameters.
+pinpoint stores its configuration info in the `com.jelockwood.pinpoint` preferences domain,  i.e. `/Library/Preferences/com.jelockwood.pinpoint.plist`, however configuration profiles pushed via your Mobile Device Management (MDM) solution are also supported as is specifying them as command line parameters.
 
 You would set the values using the standard defaults command as follows.
 
@@ -49,7 +49,13 @@ Here's a sample of `/Library/Preferences/com.jelockwood.pinpoint.plist`:
 </plist>
 
 ```
+If you are going to push these settings via an MDM e.g. JAMF JSS then you define these preferences as a Configuration Profile of type Custom Setting. Here is what an example Custom Setting would look like in JSS.
 
+![](https://github.com/jelockwood/pinpoint/blob/master/support_files/configuration-profile-custom.png)
+
+As a reminder, JSS requires you to upload the Custom Settings as an XML plist file. If the plist file is in binary format you must first convert it to XML format using the following command.
+
+`plutil -convert xml1 ExampleBinary.plist`
 
 <!-- URLs -->
 [Get your key here]: https://developers.google.com/maps/documentation/geolocation/get-api-key
