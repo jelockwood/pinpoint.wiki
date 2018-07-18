@@ -12,6 +12,6 @@ If you are only going to use pinpoint.sh via JSS then the easiest way to do this
 
 Note: Extension attribute scripts cannot be passed parameters, hence why you need to hand edit the values into the script, or see below…
 
-If you are going to use pinpoint both as an extension attribute and in its normal mode i.e. installed on the client Mac then you will find it easier to use this script -  in the extension attribute which will retrieve the latest result from the client Mac by reading the value from the file on the client Mac.
+If you are going to use pinpoint both as an extension attribute and in its normal mode i.e. installed on the client Mac then you will find it easier to use this [script](https://github.com/jelockwood/pinpoint/blob/master/pinpoint_attribute.sh) in the extension attribute which will retrieve the latest result from the client Mac by reading the value from the file on the client Mac.
 
 Note: Scripts for extension attributes in JSS cannot be passed command line parameters, you will therefore need to hard code in to the script itself the Google API key and other parameters, especially setting the parameter jamf to = 1, 
