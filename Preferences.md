@@ -49,6 +49,8 @@ Here's a sample of `/Library/Preferences/com.jelockwood.pinpoint.plist`:
 </plist>
 
 ```
+
+## Configuration Profiles
 If you are going to push these settings via an MDM e.g. JAMF JSS then you define these preferences as a Configuration Profile of type Custom Setting. Here is what an example Custom Setting would look like in JSS.
 
 ![](https://github.com/jelockwood/pinpoint/blob/master/support_files/configuration-profile-custom.png)
