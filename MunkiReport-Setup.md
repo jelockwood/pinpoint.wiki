@@ -9,19 +9,19 @@ For MunkiReport users it is recommended that you set `pinpoint` as an `update_fo
 ```bash
 $ munkiimport ~/Downloads/pinpoint-0.0.3.pkg --update_for="Munkireport" --unattended_install
       Item name [pinpoint]: 
-   Display name [pinpoint-0.0.3]: pinpoint
+   Display name [pinpoint-3.0.1]: pinpoint
     Description: A corporate utility to help locate your Mac in case of theft.
-        Version [0.0.3]: 
+        Version [3.0.1]: 
        Category: Utilities
-      Developer: Clayton Burlison
+      Developer: John Lockwood
        Catalogs [testing]:           
 
       Item name: pinpoint
    Display name: pinpoint
     Description: A corporate utility to help locate your Mac in case of theft.
-        Version: 0.0.3
+        Version: 3.0.1
        Category: Utilities
-      Developer: Clayton Burlison
+      Developer: John Lockwood
        Catalogs: testing
 
 Import this item? [y/n] y
@@ -29,13 +29,14 @@ Upload item to subdirectory path []: apps/pinpoint
 Path /Users/Shared/munki_repo/pkgs/apps/pinpoint doesn't exist. Create it? [y/n] y
 No existing product icon found.
 Attempt to create a product icon? [y/n] n
-Copying pinpoint-0.0.3.pkg to /Users/Shared/munki_repo/pkgs/apps/pinpoint/pinpoint-0.0.3.pkg...
-Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/pinpoint/pinpoint-0.0.3.plist...
+Copying pinpoint-3.0.1.pkg to /Users/Shared/munki_repo/pkgs/apps/pinpoint/pinpoint-3.0.1.pkg...
+Saving pkginfo to /Users/Shared/munki_repo/pkgsinfo/apps/pinpoint/pinpoint-3.0.3.plist...
 Rebuild catalogs? [y/n] y
 Rebuilding catalogs at /Users/Shared/munki_repo...
 ```
-
+[Autopkg instructions still to be updated - ignore for now]
 ### Setup (AutoPkg)
+
 For MunkiReport users it is recommended that you set `pinpoint` as an `update_for` your Munkireport package. If you are an AutoPkg user you can use the following instructions to setup AutoPkg:
 
 1. Add the repo 
