@@ -1,0 +1,1 @@
+An autopkg recipe to download the latest version of pinpoint is available here - https://github.com/jelockwood/recipes
