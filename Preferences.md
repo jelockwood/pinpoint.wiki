@@ -22,6 +22,8 @@ If your using command line options you can get help by specifying `pinpoint.sh -
 
 `pinpoint.sh --altitude --geocode --key yourkeygoeshere`
 
+NOTE: If you use the command line method then _all_ the other sources of preferences are ignored. This means you _must_ then include the --key option as well as any other options.
+
 ### Supported Keys
 
 | Key | Type | Default | Description |
