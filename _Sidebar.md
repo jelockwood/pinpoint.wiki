@@ -1,5 +1,6 @@
 pinpoint
 * [[ Home ]]
+* [[ Optimisation mode ]]
 * [[ Google APIs ]]
 * [[ Troubleshooting ]]
 * [[ Preferences ]]
