@@ -4,6 +4,7 @@ pinpoint
 * [[ Google APIs ]]
 * [[ Troubleshooting ]]
 * [[ Preferences ]]
+* [[ System Requirements ]]
 * [[ FAQ ]]
 
 ---
