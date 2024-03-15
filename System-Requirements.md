@@ -1,4 +1,4 @@
-Versions of pinpoint prior to version 3.3 system requirements consisted of, a Mac equipped with a Wifi interface, the ability to run a shell script and a working Internet connection. In other words almost any Mac no matter what version of macOS it was running.
+For versions of pinpoint prior to version 3.3 system requirements consisted of, a Mac equipped with a Wifi interface, the ability to run a shell script and a working Internet connection. In other words almost any Mac no matter what version of macOS it was running.
 
 However with macOS Sonoma 14.4 Apple have made a change that has 'deprecated' the Apple airport binary so it no longer functions. This binary was utilised by the pinpoint script.
 
