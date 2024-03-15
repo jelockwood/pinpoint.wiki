@@ -4,6 +4,8 @@ However with macOS Sonoma 14.4 Apple have made a change that has 'deprecated' th
 
 Therefore if you are running macOS Sonoma 14.4 or later new additional requirements apply. You now in addition require a suitable version of Python3 to be installed and this needs also to have the PyObjc and CoreWLAN frameworks to be installed. I therefore recommend using the pre-built version of Python3 created by the MacAdmins group as this includes all the required components and already has a pre-built installer package.
 
+Note: My script as written assumes you follow my recommendation and use the MacAdmins Python3, however if you edit my pinpoint_scan.py script and modify the 'Shebang' line to point to a different Python3 installation and as long as that has all the required Python frameworks then it should still work. Any such change will need to be repeated if/when you update your installed copy of pinpoint.
+
 It can be downloaded via the following link or as mentioned below via my AutoPkg recipe.
 
 [MacAdmins Python3](https://github.com/macadmins/python/releases)
