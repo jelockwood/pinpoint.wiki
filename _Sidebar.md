@@ -2,6 +2,7 @@ pinpoint
 * [[ Home ]]
 * [[ Optimisation mode ]]
 * [[ Google APIs ]]
+* [[ Enabling Location Services ]]
 * [[ Troubleshooting ]]
 * [[ Preferences ]]
 * [[ System Requirements ]]
