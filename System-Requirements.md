@@ -3,6 +3,7 @@
 1. A Mac with a working and enabled WiFi interface
 1. A working Internet connection
 1. A Google API account as documented here - [Google APIs](https://github.com/jelockwood/pinpoint/wiki/Google-APIs)
+1. Version 3.0 or later of pinpoint
 
 
 # macOS 14.4 or later
@@ -10,6 +11,7 @@
 1. A Mac with a working and enabled WiFi interface
 1. A working Internet connection
 1. A Google API account as documented here - [Google APIs](https://github.com/jelockwood/pinpoint/wiki/Google-APIs)
+1. Version 3.3 or later of pinpoint
 1. Location Services to be enabled
 1. Python3 to be installed with the Pyobjc and CoreWLAN frameworks also installed for that Python (it is strongly recommended to use the MacAdmins copy of Python3 which is pre-built and has all these requirements.)
 1. The above copy of Python needs permission granted to use Location Services in Privacy & Security in System Preferences
