@@ -31,3 +31,8 @@ The pinpoint launchdaemon is set to run a query very hour, if you only used the 
 3. [Getting an Elevation API key](https://developers.google.com/maps/documentation/elevation/get-api-key)
 
 Note: You can and indeed I strongly recommend you do use the same API key for all three APIs. My pinpoint is only designed to use a single API key.
+
+## UPDATE 
+As of March 2025 Google are changing their API usage criteria and this may mean users are more likely to exceed the 'free' use threshold and incur costs. Pinpoint now includes two optional features to help avoid this, the first is a set of changes provided by Ofir Gal which compare the latest SSID list with the previous SSID list and if changes are considered minimal then the changes will not call the Google APIs to do new lookups, these changes are activated by the 'optimise' option. The second change is the use of an optional web-served text document listing known and trusted SSIDs, if your device is connected to one of these then it is assumed your location is already known i.e. you are in your office and again the Google APIs are not called.
+
+For information about the new Google charges that will be introduced in March 2025 see this [link](https://mapsplatform.google.com/pricing-calculator/?utm_medium=MSA&utm_source=GMP_Billing_Admin&utm_campaign=Dec_24&utm_content=Calculator).
