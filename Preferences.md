@@ -6,7 +6,10 @@ You would set the values using the standard defaults command as follows.
 ```
 sudo defaults write /Library/Preferences/com.jelockwood.pinpoint USE_GEOCODE -bool TRUE
 sudo defaults write /Library/Preferences/com.jelockwood.pinpoint USE_ALTITUDE -bool FALSE
+sudo defaults write /Library/Preferences/com.jelockwood.pinpoint DEBUG -bool FALSE
+sudo defaults write /Library/Preferences/com.jelockwood.pinpoint OPTIMISE -bool FALSE
 sudo defaults write /Library/Preferences/com.jelockwood.pinpoint YOUR_API_KEY -string "yourkeygoeshere"
+sudo defaults write /Library/Preferences/com.jelockwood.pinpoint KNOWN_NETWORKS_URL -string "yoururlgoeshere"
 ```
 
 The order pinpoint looks for preferences is -
@@ -30,7 +33,10 @@ NOTE: If you use the command line method then _all_ the other sources of prefere
 | --- | -------- | ------- | ----------- |
 | USE_GEOCODE | boolean | TRUE | If set to true then pinpoint will also use the Google Geocode API to look up the street address for the location, if set to false it skips this and records the location as an empty string but saves on an additional API call thereby either preventing you exceeding your quota or reducing the cost. | 
 | USE_ALTITUDE | boolean | FALSE | If set to true then pinpoint will also use the Google Elevation API to determine the altitude, if set to false it skips this and records the altitude as zero but saves on an additional API call thereby either preventing you exceeding your quota or reducing the cost. | 
+| DEBUG | boolean | FALSE | If set to true then pinpoint will output entries to a debug log. | 
+| OPTIMISE | boolean | FALSE | If set to true then pinpoint will use additional logic provided by Ofir Gal to only call the Google APIs if it is determined the location has not changed enough to merit a lookup. | 
 | YOUR_API_KEY | string |  | API key for using the Google location service api. [Get your key here]. |
+| KNOWN_NETWORKS_URL | string |  | URL for text list of known location SSIDs. |
 
 ## Sample
 
