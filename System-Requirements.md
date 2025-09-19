@@ -12,6 +12,7 @@
 1. A working Internet connection
 1. A Google API account as documented here - [Google APIs](https://github.com/jelockwood/pinpoint/wiki/Google-APIs)
 1. Version 3.4 or later of pinpoint
+1. The macadmins 3.10.11 release of Python as available here - [Python](https://github.com/macadmins/python/releases/tag/v3.10.11.80742)
 1. The additional pinpoint_scan.sh script which acts as a replacement for the now deprecated /System/Library/PrivateFrameworks/Apple80211.framework/Versions/A/Resources/airport tool
 
 ## Additional Information
